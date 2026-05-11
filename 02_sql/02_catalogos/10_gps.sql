@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS catalogos.gps CASCADE;
+
+CREATE TABLE IF NOT EXISTS catalogos.gps (
+
+    id_gps SERIAL PRIMARY KEY,
+
+    nombre_gps VARCHAR(150) UNIQUE NOT NULL,
+
+    activo BOOLEAN DEFAULT TRUE
+
+);

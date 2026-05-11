@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Node / frontend
+node_modules/
+.next/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Logs y temporales
+*.log
+11_logs/
+15_temp/
+
+# Respaldos y archivos generados
+07_respaldos/
+13_respaldos_sql/
+*.bak
+*.backup
+*.dump
+*.tmp
+
+# Bases locales opcionales
+*.sqlite
+*.db
+
+# Multimedia pesada
+10_multimedia/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
